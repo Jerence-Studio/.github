@@ -6,8 +6,8 @@ Central hub for project documentation, resources and team coordination.
 
 | Resource | Link |
 |---|---|
-| Google Drive | [Open Drive](URL) |
-| Game Design Document (GDD) | [View Document](URL) |
+| Google Drive | [Open Drive](https://drive.google.com/drive/folders/1MTeGJWUuiAEa7LQS-MFJhGI49elSjvS3?usp=drive_link) |
+| Game Design Document (GDD) | [View Document](https://docs.google.com/document/d/1yMGW9yguzrlYDU7BY7-e5scLte9zs69joR6tqMcXdYw/edit?tab=t.0) |
 | FYP Proposal | [View Proposal](URL) |
 | Team Structure | [View Document](URL) |
 
